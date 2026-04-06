@@ -1,0 +1,72 @@
+
+                        <!-- nya code start from 50 -->
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoTrack | Premium AQI</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="glass-card">
+        <header>
+            <div class="user-profile">
+                <div class="avatar">DM</div>
+                <span>Deepanshu Mathurya</span>
+            </div>
+        </header>
+
+        <section class="main-display">
+            <div class="gauge-wrapper">
+                <div class="gauge">
+                    <div class="gauge-body">
+                        <div class="gauge-fill" id="aqi-fill"></div>
+                        <div class="gauge-cover">
+                            <h1 id="aqi-value">--</h1>
+                            <p id="aqi-status">Detecting...</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="search-section">
+            <div class="input-group">
+                <input type="text" id="cityInput" placeholder="Where are you going?">
+                <button onclick="searchCity()" class="btn-search">Search</button>
+            </div>
+            <button onclick="getLocation()" class="btn-location">📍 My Location</button>
+        </section>
+
+        <div id="map"></div>
+
+        <section class="info-grid">
+            <div class="info-item">
+                <small>24h Forecast</small>
+                <strong id="pred-value">--</strong>
+            </div>
+            <div class="info-item">
+                <small>Best Time</small>
+                <strong id="best-time">--</strong>
+            </div>
+        </section>
+
+        <div class="advice-box">
+            <p id="health-advice">Enter a city to get health tips.</p>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="script.js"></script>
+</body>
+</html> 
