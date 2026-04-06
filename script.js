@@ -54,7 +54,7 @@ const map = L.map('map').setView([20.5937, 78.9629], 5);
 L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png').addTo(map);
 
 const API_TOKEN = '61f8b647db6018a690b7bd3ce1fe67eff38a8154'; 
-const PYTHON_BACKEND_URL = "http://127.0.0.1:5000";
+const PYTHON_BACKEND_URL = "https://aqi-backend-4mdp.onrender.com";
 let currentMarker = null; // To keep track of the marker
 
 // --- FEATURE: USE MY LOCATION WITH FLY ANIMATION ---
@@ -220,3 +220,4 @@ function updateGauge(aqi) {
         fill.style.background = "#e74c3c"; 
     }
 }
+
